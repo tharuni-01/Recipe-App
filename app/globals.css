@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf7f1; /* warm cream */
+  --foreground: #2a2521; /* espresso */
+  --card: #ffffff;
+  --muted: #6d645b; /* warm gray — ~4.7:1 on cream (AA) */
+  --border: #e8e0d4;
+  --accent: #c1410b; /* terracotta */
+  --accent-soft: #fbeee4; /* tint for chips/fills */
+  /* Light-first: lock the scheme so a dark OS theme can't wash out the palette. */
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-fraunces);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+}
